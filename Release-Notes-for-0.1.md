@@ -1,4 +1,4 @@
-These are the release notes for Soccer CLI 0.0.1.
+These are the release notes for Soccer CLI 0.1.
 
 This version of Soccer CLI has been tested on Python 2.6, 2.7 and PyPy.
 
